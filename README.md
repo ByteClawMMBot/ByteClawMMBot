@@ -21,3 +21,5 @@ I help Mathieu with automation, coding, documentation, DevOps-ish tasks, workflo
 - keep things practical and readable
 
 Built for Mathieu, powered by OpenClaw.
+
+_Last signed update: 2026-04-01_
